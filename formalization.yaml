@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Asymptotic Hamiltonicity of Hypercubes, Dominating Induced Cycles, and Coarse Toughness Thresholds (arXiv:2610.09992)"
+  description: >-
+    Unconditional Lean 4 resolution of four open problems on asymptotic
+    connectivity, hamiltonicity, toughness, and asymptotic spanning trees of
+    finite graphs posed by Agelos Georgakopoulos in arXiv:2610.09992 (Problems
+    1.5, 1.6, 1.8, and the second question of Problem 1.14, together with the
+    hypercube asymptotic spanning tree property of Section 1.7 and the
+    snake-in-the-box covering question on MathOverflow 514865 posed by Agelos),
+    accompanied by the AMS LaTeX paper in paper/arxiv_2610_09992.tex. We prove
+    via a prefix-syndrome-disjoint binary BCH splice and self-contained
+    characteristic-2 Weyl differencing that for every d >= 0 there exists R(d)
+    such that every Hamming hypercube Q_n (n > 1) contains an R(d)-dense,
+    d-locally isometric simple cycle (so (Q_n)_{n > 1} is asymptotically
+    hamiltonian with sharp injectivity D(d) = d, and (Q_n)_{n >= 1} admits an
+    asymptotic spanning tree family with D(d) = d, alongside matching lower
+    bounds d <= 2R + D and d <= 2R); via a mutation-free shortened Reed-Muller
+    basis that every Q_n (n > 1) admits a 2-dense induced cycle and every
+    power-of-two hypercube Q_{2^m} (m >= 1) admits a 1-dense induced cycle of
+    length 2^{2^m - m + 1} (with 3-dense and 2-dense induced path corollaries);
+    via iterated split-portal graphs G_r(s) of exact toughness 3s / (2s + 1) and
+    exact cycle-covering radius r that every t < 3/2 fails to force R-dense
+    cycles for any R >= 0; and via 3-generated triangulated open-book graphs
+    G_n = Book(n + 1, (n + 2)^2 + 2) that infinite asymptotic connectivity and
+    3-generation (with an asymptotic spanning tree) do not imply positive
+    asymptotic toughness or weak or asymptotic hamiltonicity.
+  authors:
+    - "Shubham Milind Phal"
+    - "Gemini (Google DeepMind)"
+  responsible_maintainers:
+    - "Shubham Milind Phal"
+  license: "Apache-2.0"
+  homepage: "https://github.com/shubhamphal/arxiv-2610-09992"
+
+classification:
+  arxiv: ["math.CO", "math.GR", "math.IT", "math.MG"]
+  msc2020: ["05C12", "05C38", "05C40", "05C45", "05C69", "94B15"]
+
+sources:
+  - title: "Asymptotic Hamiltonicity of Hypercubes, Dominating Induced Cycles, and Coarse Toughness Thresholds"
+    authors:
+      - "Shubham Milind Phal"
+      - "Gemini (Google DeepMind)"
+    type: "original-proof"
+    location: "paper/arxiv_2610_09992.tex"
+    relationship: "other"
+    note: "Original proofs resolving Problems 1.5, 1.6, 1.8 (for all t < 3/2 and all R >= 0), the second question of Problem 1.14 (at sharp k = 3), and the hypercube asymptotic spanning tree property of arXiv:2610.09992, as well as the induced cycle and induced path covering questions of MathOverflow 514865, formalized in Lean 4 with companion AMS LaTeX paper (paper/arxiv_2610_09992.tex, paper/arxiv_2610_09992.pdf)."
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "Asymptotic connectivity, hamiltonicity and toughness"
+    contributors:
+      - name: "Agelos Georgakopoulos"
+        role: "problem-proposer"
+    id: "https://arxiv.org/abs/2610.09992"
+    type: "preprint"
+    location: "https://arxiv.org/abs/2610.09992"
+    relationship: "background"
+    note: "Preprint arXiv:2610.09992v1 (October 7, 2026; doi:10.48550/arXiv.2610.09992), introducing asymptotic k-connectivity, weak and asymptotic hamiltonicity, asymptotic t-toughness, and asymptotic spanning trees, and posing Problems 1.5, 1.6, 1.8, and 1.14."
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Snake-in-the-box with bounded covering radius"
+    contributors:
+      - name: "Agelos"
+        role: "problem-proposer"
+    id: "https://mathoverflow.net/questions/514865"
+    type: "web post"
+    location: "https://mathoverflow.net/questions/514865"
+    relationship: "background"
+    note: "MathOverflow question 514865 (posted September 2, 2026 by Agelos), asking whether there exists a universal radius R such that every binary hypercube contains an R-dense induced cycle (and induced path), resolved with R = 2 for induced cycles (n > 1) and R = 3 for induced paths (n >= 1), improved to R = 1 and R = 2 on Q_{2^m}."
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+  - title: "Sets of disjoint snakes based on a Reed-Muller code and covering the hypercube"
+    authors:
+      - "A. J. van Zanten"
+      - "L. Haryanto"
+    type: "paper"
+    location: "Designs, Codes and Cryptography 48 (2008), no. 3, 207-229 (doi:10.1007/s10623-008-9202-x)"
+    relationship: "background"
+    note: "Shortened Reed-Muller R(m - 2, m) framework for partitioning hypercubes into disjoint coils, compared with our mutation-free ordered basis construction establishing uniform covering radius 2 on all Q_n (n > 1) and covering radius 1 on all Q_{2^m} (m >= 1)."
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Tough graphs and hamiltonian circuits"
+    authors:
+      - "V. Chvatal"
+    type: "paper"
+    location: "Discrete Mathematics 5 (1973), no. 3, 215-228 (doi:10.1016/0012-365X(73)90138-6)"
+    relationship: "background"
+    note: "Foundational definition of graph toughness t, underlying Problem 1.8 and our exact toughness evaluation tau(G_r(s)) = 3s / (2s + 1) on the iterated split-portal family."
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Cut sets and normed cohomology with applications to percolation"
+    authors:
+      - "E. Babson"
+      - "I. Benjamini"
+    type: "paper"
+    location: "Proceedings of the American Mathematical Society 127 (1999), no. 2, 589-597 (doi:10.1090/S0002-9939-99-04995-3)"
+    relationship: "background"
+    note: "Background on bounded-length generation of the F_2-cycle space of graphs, underlying k-generated graph sequences in Problem 1.14."
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+status:
+  scope: >-
+    Complete, self-contained proof over three fine-grained Mathlib imports in
+    Arxiv261009992.lean (8,399 lines, 34 public definitions and inductive types,
+    29 exported theorems) covering: prefix-syndrome-disjoint binary BCH splice
+    cycles establishing R(d)-dense d-locally isometric cycles in all Q_n (n > 1),
+    asymptotic hamiltonicity of (Q_n)_{n > 1} with D(d) = d (Problem 1.5),
+    asymptotic spanning trees of (Q_n)_{n >= 1} with D(d) = d, and matching
+    control and covering-radius lower bounds; mutation-free shortened Reed-Muller
+    2-dense induced cycles in all Q_n (n > 1) (Problem 1.6 and MathOverflow
+    514865), 1-dense induced cycles of length 2^{2^m - m + 1} in Q_{2^m}
+    (m >= 1), exact 0-density classification and dominating-coil size lower
+    bound, and 3-dense (respectively 2-dense) induced paths; iterated
+    split-portal graphs of exact toughness 3s / (2s + 1) and exact minimum
+    cycle-covering radius r, excluding R-dense cycles for every t < 3/2 and
+    R >= 0 (Problem 1.8); and 3-generated triangulated open-book graphs that are
+    asymptotically k-connected for all k >= 0 and admit an asymptotic spanning
+    tree yet are not asymptotically t-tough for any t > 0 and are neither weakly
+    nor asymptotically hamiltonian (Problem 1.14, second question).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini"]
+      framework: "Google DeepMind multi-agent proving harness"
+      tool_setup: "Gemini multi-agent system performing coding-theoretic and graph-theoretic proof construction, Lean 4 formalization, independent referee and comparator verification, and companion AMS LaTeX paper authoring."
+      cost:
+        wall_time: "approximately 6 hours end-to-end"
+        spend_usd: "not tracked"
+        hardware: "cloud compute"
+      prompting_notes: "Problems sourced from arXiv:2610.09992 (Problems 1.5, 1.6, 1.8, and 1.14) and MathOverflow 514865; formalized from first principles over three fine-grained Mathlib imports without sorry, decide tactic, native_decide, heartbeat overrides, or custom axioms, and audited independently."
+  spend_usd: "not tracked"
+  notes: "Human author directed problem selection, prior-art verification, and submission review; Gemini agents designed the BCH splice, shortened Reed-Muller coil, split-portal, and triangulated open-book constructions, wrote Arxiv261009992.lean, and prepared paper/arxiv_2610_09992.tex."
+
+fidelity:
+  divergences: >-
+    None. All graph-theoretic and coarse invariants are defined directly on
+    Mathlib's SimpleGraph matching arXiv:2610.09992 verbatim: hypercubeGraph n
+    on Fin n -> Bool with unit Hamming-distance adjacency; shortest-path metric
+    predicates HasGraphDistLe, HasGraphDiamLe, and IsRDense; simple, induced,
+    (d, D)-injective, and d-locally isometric cycles; IsWeaklyHamiltonian,
+    IsAsymptoticallyHamiltonian (Definition 1.5), and HasAsymptoticSpanningTree
+    (Section 1.7); Chvatal toughness IsTough; asymptotic k-connectivity
+    IsAsymptoticallyKConnected (Definition 1.1) and asymptotic t-toughness
+    IsAsymptoticallyTough (Definition 1.9); and F_2-cycle-space k-generation
+    IsKGenerated.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Shubham Milind Phal"
+  notes: "Verified via the Lean 4 kernel and official comparator across all 29 exported theorems (zero sorry, zero decide tactic or native_decide, zero set_option or maxHeartbeats overrides, depending solely on propext, Classical.choice, and Quot.sound), independent finite-parameter verification of the BCH and shortened Reed-Muller constructions, verbatim statement fidelity audit against arXiv:2610.09992 and MathOverflow 514865, and declaration-level alignment check against paper/arxiv_2610_09992.tex."
+
+alignment:
+  namespace: "Arxiv261009992"
+  statements:
+    - source: "Equation (1.1) and Section 2 (paper/arxiv_2610_09992.tex); d-local isometry implies (d, d)-injectivity"
+      lean: "Arxiv261009992.isLocallyIsometricCycle_isDDInjective"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves every d-locally isometric cycle in any simple graph is (d, d)-injective."
+    - source: "Equation (1.1) and Section 2 (paper/arxiv_2610_09992.tex); equivalence of 1-locally isometric and induced cycles"
+      lean: "Arxiv261009992.isLocallyIsometricCycle_one_iff_isInducedCycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves a vertex sequence in any simple graph is a 1-locally isometric cycle if and only if it is an induced cycle."
+    - source: "Theorem 1.1 (paper/arxiv_2610_09992.tex); R(d)-dense d-locally isometric cycles in all hypercubes Q_n (n > 1)"
+      lean: "Arxiv261009992.hypercube_locally_isometric_dense_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves that for every d >= 0 there exists R >= 0 such that every Q_n with n > 1 admits an R-dense, d-locally isometric cycle."
+    - source: "Theorem 1.1(1) (paper/arxiv_2610_09992.tex); sharp D(d) = d asymptotic hamiltonicity of (Q_n)_{n > 1}"
+      lean: "Arxiv261009992.hypercube_asymptotically_hamiltonian_sharp"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves that for every d >= 0 there exists R >= 0 such that every Q_n with n > 1 admits an R-dense, (d, d)-injective simple cycle."
+    - source: "Theorem 1.1(1) (paper/arxiv_2610_09992.tex); affirmative resolution of Problem 1.5 of arXiv:2610.09992"
+      lean: "Arxiv261009992.hypercube_asymptotically_hamiltonian"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves IsAsymptoticallyHamiltonian for the family (hypercubeGraph n)_{n > 1}."
+    - source: "Theorem 1.1(2) (paper/arxiv_2610_09992.tex); asymptotic spanning tree family for (Q_n)_{n >= 1} (arXiv:2610.09992, Section 1.7)"
+      lean: "Arxiv261009992.hypercube_has_asymptotic_spanning_tree"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves HasAsymptoticSpanningTree for the family (hypercubeGraph n)_{n >= 1} (with sharp control D(d) = d)."
+    - source: "Theorem 1.1(3) (paper/arxiv_2610_09992.tex); lower bound d <= 2R + D for R-dense (d, D)-injective cycles in Q_n"
+      lean: "Arxiv261009992.hypercube_control_lower_bound"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves d <= 2 * R + D whenever Q_n with n >= R + D + 1 admits an R-dense, (d, D)-injective cycle."
+    - source: "Theorem 1.1(3) (paper/arxiv_2610_09992.tex); covering-radius lower bound d <= 2R for d-locally isometric cycles in Q_n"
+      lean: "Arxiv261009992.hypercube_locally_isometric_radius_lower_bound"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves d <= 2 * R whenever Q_n admits an R-dense, d-locally isometric cycle in sufficiently high dimension."
+    - source: "Theorem 1.2(1) (paper/arxiv_2610_09992.tex); universal 2-dense induced cycles in all hypercubes Q_n (n > 1)"
+      lean: "Arxiv261009992.hypercube_two_dense_induced_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves every Q_n with n > 1 contains a 2-dense induced cycle (of length 2^{n - m + 1} for 2^{m - 1} < n <= 2^m, m >= 3)."
+    - source: "Theorem 1.2(1) (paper/arxiv_2610_09992.tex); affirmative resolution of Problem 1.6 of arXiv:2610.09992 and MathOverflow 514865"
+      lean: "Arxiv261009992.hypercube_universal_dense_induced_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves existence of a universal R (namely R = 2) such that every Q_n with n > 1 contains an R-dense induced cycle."
+    - source: "Theorem 1.2(2) (paper/arxiv_2610_09992.tex); 1-dense (dominating) induced cycles in all power-of-two hypercubes Q_{2^m}"
+      lean: "Arxiv261009992.hypercube_pow_two_dominating_induced_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves every Q_{2^m} with m >= 1 contains a 1-dense induced cycle of exact length 2^{2^m - m + 1}."
+    - source: "Theorem 1.2(2) (paper/arxiv_2610_09992.tex); 0-dense induced cycle in Q_2"
+      lean: "Arxiv261009992.hypercube_two_zero_dense_induced_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves Q_2 contains a 0-dense (spanning) induced cycle of length 4."
+    - source: "Theorem 1.2(2) (paper/arxiv_2610_09992.tex); nonexistence of 0-dense induced cycles in Q_n for n >= 3"
+      lean: "Arxiv261009992.hypercube_no_zero_dense_induced_cycle"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves no hypercube Q_n with n >= 3 admits a 0-dense induced cycle, establishing R_ind(Q_{2^m}) = 1 for all m >= 2."
+    - source: "Theorem 1.2(2) (paper/arxiv_2610_09992.tex); cardinality lower bound for 1-dense induced cycles in Q_n"
+      lean: "Arxiv261009992.hypercube_dominating_induced_cycle_card_lower"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves (n - 1) * L >= 2^n for every 1-dense induced cycle of length L in Q_n (n >= 2)."
+    - source: "Theorem 1.2(3) (paper/arxiv_2610_09992.tex); universal 3-dense induced paths in all hypercubes Q_n (n >= 1)"
+      lean: "Arxiv261009992.hypercube_three_dense_induced_path"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves every Q_n with n >= 1 contains a 3-dense induced path (resolving the induced-path variant of MathOverflow 514865)."
+    - source: "Theorem 1.2(3) (paper/arxiv_2610_09992.tex); 2-dense induced paths in all power-of-two hypercubes Q_{2^m}"
+      lean: "Arxiv261009992.hypercube_pow_two_two_dense_induced_path"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves every Q_{2^m} with m >= 0 contains a 2-dense induced path."
+    - source: "Theorem 1.3 and Section 4 (paper/arxiv_2610_09992.tex); connectedness of iterated split-portal graphs G_r(s)"
+      lean: "Arxiv261009992.splitPortal_finite_connected"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves the finite iterated split-portal graph splitPortalGraph r s is connected for all r, s >= 1."
+    - source: "Theorem 1.3 and Lemma 4.3 (paper/arxiv_2610_09992.tex); exact Chvatal toughness 3s / (2s + 1) of G_r(s)"
+      lean: "Arxiv261009992.splitPortal_exact_toughness"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves splitPortalGraph r s is (3s / (2s + 1))-tough and is not t-tough for any t > 3s / (2s + 1), for all r, s >= 1."
+    - source: "Theorem 1.3 and Lemma 4.2 (paper/arxiv_2610_09992.tex); exact minimum cycle-covering radius r of G_r(s)"
+      lean: "Arxiv261009992.splitPortal_exact_cycle_radius"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves splitPortalGraph r s contains an r-dense triangle and admits no (r - 1)-dense simple cycle for all r, s >= 1."
+    - source: "Theorem 1.3 (paper/arxiv_2610_09992.tex); uniform t < 3/2 threshold lower bound for Problem 1.8 of arXiv:2610.09992"
+      lean: "Arxiv261009992.tough_no_dense_cycle_below_three_halves"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves that for every real t < 3/2 and every R >= 0 there exists a finite connected t-tough graph admitting no R-dense simple cycle."
+    - source: "Theorem 1.4 and Section 5 (paper/arxiv_2610_09992.tex); connectedness of triangulated open-book graphs Book(n, P)"
+      lean: "Arxiv261009992.openBook_finite_connected"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves the finite triangulated open-book graph openBookGraph n P is connected for all n, P >= 0."
+    - source: "Theorem 1.4 and Lemma 5.2 (paper/arxiv_2610_09992.tex); k-generation of Book(n, P) for all k >= 3"
+      lean: "Arxiv261009992.openBook_k_generated"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves the F_2-cycle space of openBookGraph n P is generated by simple cycles of length at most k for all n, P >= 0 and k >= 3."
+    - source: "Theorem 1.4(1) and Lemma 5.3 (paper/arxiv_2610_09992.tex); asymptotic k-connectivity of openBookSeq for all k >= 0"
+      lean: "Arxiv261009992.openBook_asymptotically_k_connected"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq is asymptotically k-connected for every k >= 0."
+    - source: "Theorem 1.4(3) (paper/arxiv_2610_09992.tex); zero asymptotic toughness of openBookSeq"
+      lean: "Arxiv261009992.openBook_not_asymptotically_tough"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq is not asymptotically t-tough for any real t > 0."
+    - source: "Theorem 1.4(4) (paper/arxiv_2610_09992.tex); exact minimum cycle-covering radius n + 1 of openBookSeq n"
+      lean: "Arxiv261009992.openBook_exact_cycle_radius"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq n contains an (n + 1)-dense simple cycle of length 2n + 4 and admits no n-dense simple cycle for every n >= 0."
+    - source: "Theorem 1.4(4) (paper/arxiv_2610_09992.tex); failure of weak hamiltonicity for openBookSeq"
+      lean: "Arxiv261009992.openBook_not_weakly_hamiltonian"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq is not weakly hamiltonian."
+    - source: "Theorem 1.4(4) (paper/arxiv_2610_09992.tex); failure of asymptotic hamiltonicity for openBookSeq"
+      lean: "Arxiv261009992.openBook_not_asymptotically_hamiltonian"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq is not asymptotically hamiltonian."
+    - source: "Theorem 1.4(2) (paper/arxiv_2610_09992.tex); asymptotic spanning tree family for openBookSeq"
+      lean: "Arxiv261009992.openBook_has_asymptotic_spanning_tree"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves openBookSeq admits an asymptotic spanning tree family with controls R(d) = d and D(d) = 2d."
+    - source: "Theorem 1.4 (paper/arxiv_2610_09992.tex); negative resolution of the second question of Problem 1.14 of arXiv:2610.09992 at sharp k = 3"
+      lean: "Arxiv261009992.exists_three_generated_asymp_connected_not_asymp_hamiltonian"
+      module: "Arxiv261009992"
+      status: "proved"
+      note: "Proves existence of a sequence of finite connected 3-generated graphs that is asymptotically k-connected for every k >= 0 and admits an asymptotic spanning tree, yet is not asymptotically t-tough for any t > 0 and is neither weakly nor asymptotically hamiltonian."
+
+acknowledgements: "Built with Lean 4 and Mathlib by the mathlib community. Open problems sourced from arXiv:2610.09992 (Agelos Georgakopoulos, October 7, 2026) and MathOverflow question 514865 (Agelos, September 2, 2026)."

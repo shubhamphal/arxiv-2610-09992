@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv261009992.isLocallyIsometricCycle_isDDInjective",
+    "Arxiv261009992.isLocallyIsometricCycle_one_iff_isInducedCycle",
+    "Arxiv261009992.hypercube_locally_isometric_dense_cycle",
+    "Arxiv261009992.hypercube_asymptotically_hamiltonian_sharp",
+    "Arxiv261009992.hypercube_asymptotically_hamiltonian",
+    "Arxiv261009992.hypercube_has_asymptotic_spanning_tree",
+    "Arxiv261009992.hypercube_control_lower_bound",
+    "Arxiv261009992.hypercube_locally_isometric_radius_lower_bound",
+    "Arxiv261009992.hypercube_two_dense_induced_cycle",
+    "Arxiv261009992.hypercube_universal_dense_induced_cycle",
+    "Arxiv261009992.hypercube_pow_two_dominating_induced_cycle",
+    "Arxiv261009992.hypercube_two_zero_dense_induced_cycle",
+    "Arxiv261009992.hypercube_no_zero_dense_induced_cycle",
+    "Arxiv261009992.hypercube_dominating_induced_cycle_card_lower",
+    "Arxiv261009992.hypercube_three_dense_induced_path",
+    "Arxiv261009992.hypercube_pow_two_two_dense_induced_path",
+    "Arxiv261009992.splitPortal_finite_connected",
+    "Arxiv261009992.splitPortal_exact_toughness",
+    "Arxiv261009992.splitPortal_exact_cycle_radius",
+    "Arxiv261009992.tough_no_dense_cycle_below_three_halves",
+    "Arxiv261009992.openBook_finite_connected",
+    "Arxiv261009992.openBook_k_generated",
+    "Arxiv261009992.openBook_asymptotically_k_connected",
+    "Arxiv261009992.openBook_not_asymptotically_tough",
+    "Arxiv261009992.openBook_exact_cycle_radius",
+    "Arxiv261009992.openBook_not_weakly_hamiltonian",
+    "Arxiv261009992.openBook_not_asymptotically_hamiltonian",
+    "Arxiv261009992.openBook_has_asymptotic_spanning_tree",
+    "Arxiv261009992.exists_three_generated_asymp_connected_not_asymp_hamiltonian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
